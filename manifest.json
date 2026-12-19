@@ -1,0 +1,18 @@
+{
+  "name": "ClearVoice \u2014 Speech Trainer & Translator",
+  "short_name": "ClearVoice",
+  "description": "Personalized speech trainer, 200-phrase voice matcher, progression tests, and clear speaker output.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF8EC",
+  "theme_color": "#E86F51",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
